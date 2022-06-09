@@ -1,1 +1,2 @@
-# Wwise Tools V2.0使用说明
+# Wwise Tools使用说明
+持续开发中，说明晚些发布:)
